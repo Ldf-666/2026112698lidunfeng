@@ -18,7 +18,7 @@
 <div class="wrap"><article>
 <div class="crumb"><a href="index.html">目录</a> / 10 PCB 设计</div>
 <h1>10　PCB 设计</h1>
-<p class="lede">第一次画板：把一张人物头像做成丝印，眼睛的位置正好放两颗红色 LED。</p>
+<p class="lede">第一次画 PCB（只做设计，没有打样）：把一张人物头像做成丝印，眼睛的位置正好放两颗红色 LED。</p>
 
 <section class="sec"><h2>日期</h2>
 <p>2026 年 11 月 25 日。</p>
@@ -42,7 +42,7 @@
 <tr><td>U1</td><td>SS12D00G2</td><td>三脚拨动开关</td><td>1</td></tr>
 <tr><td>B1</td><td>CR2032-BS-2-1</td><td>CR2032 纽扣电池座</td><td>1</td></tr>
 <tr><td>电池</td><td>CR2032</td><td>3 V</td><td>1</td></tr>
-<tr><td>PCB</td><td>—</td><td>深蓝阻焊、白色丝印，打样</td><td>1</td></tr>
+<tr><td>PCB</td><td>—</td><td>深蓝阻焊、白色丝印（仅设计，未打样）</td><td>1</td></tr>
 </table>
 </section>
 
@@ -52,7 +52,7 @@
   <li>导入 KiCad 放在丝印层当图案；深蓝阻焊 + 白色丝印的效果先在 3D 预览里看。</li>
   <li>按原理图摆封装：两颗 0805 LED 对准头像的两只眼睛，CR2032 电池座 B1 放板子上方，拨动开关 U1 放左侧，R1、R2 放右侧。</li>
   <li>布线：B1 正极 → U1 的 1 脚；U1 的 2 脚同时接 LED1、LED2 的阳极；两颗 LED 的阴极各串 R2 / R1 回到 B1 负极；U1 的 3 脚悬空（原理图里打了 NC 叉）。</li>
-  <li>DRC 检查，3D 预览确认头像清晰、LED 位置正确，导出 Gerber 送打样。</li>
+  <li>DRC 检查，3D 预览确认头像清晰、LED 位置正确。这一周只做到设计，没有下单打样。</li>
 </ol>
 <figure><img src="image/pcb_schematic.png" alt="原理图"><figcaption>原理图：B1 CR2032 → U1 SS12D00G2 拨动开关 → 两路 LED（YLED0805R）各串 100 Ω 限流电阻回到负极。</figcaption></figure>
 <figure><img src="image/pcb_layout.png" alt="KiCad 布局布线"><figcaption>KiCad 布局布线：大圆是 CR2032 电池座 B1，左侧三针是拨动开关 U1，两颗 LED 正好落在头像的眼睛上，右侧是 R1、R2；金色线条是丝印层的头像。</figcaption></figure>
@@ -65,8 +65,7 @@
 </section>
 
 <section class="sec"><h2>成果演示</h2>
-<p>上面三张图就是这块板子的完整设计：原理图、布局布线、3D 预览。</p>
-<span class="pending">打样回来的实物照片待补。</span>
+<p>这一版只做了设计、没有打样，成果就是上面三张图：原理图、布局布线、3D 预览。</p>
 </section>
 <div class="pager"><a href="9.html"><span class="lab">上一节</span>← 9 中期创客项目</a><a href="11.html" style="text-align:right"><span class="lab">下一节</span>11 讲座与企业参观 →</a></div>
 </article></div>
