@@ -88,7 +88,7 @@
 <tr><td>6~30 V 输入</td><td>12 V 适配器 → DC-DC 的 DC 圆孔或 IN+ / GND 端子</td></tr>
 </table>
 <p><strong>接线顺序：</strong>先接电源（空载量 5 V / 3.3 V）→ 接主控供电 → 接两只舵机（5 V 独立供电、共地，上电测动作）→ 接 OLED（I²C 扫描确认 0x3C）→ 接双路灰度（拧两个电位器标定白 / 黑翻转）→ 接蜂鸣器和 LED → 最后接继电器（验证 5 V / 3.3 V 切换）。</p>
-<figure><img src="image/final_wiring.png" alt="接线总图"><figcaption>接线总图：DC-DC 降压模块供电、ESP32-S3 主控、OLED、双路灰度、双舵机、蜂鸣器与继电器。</figcaption></figure>
+<figure><img src="image/final_wiring.png" alt="接线总图"><figcaption>接线总图（单路 TCRT5000 版：DC-DC 供电 + 各信号线）；双路灰度模块（LO→GPIO2 / RO→GPIO1）和继电器（GPIO15）的接法见上面的 <a href="wiring.html">接线流程方案</a>。</figcaption></figure>
 </section>
 
 <section class="sec"><h2>制作过程</h2>
